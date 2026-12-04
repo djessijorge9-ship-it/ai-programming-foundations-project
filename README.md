@@ -4,7 +4,7 @@ This project builds a reproducible exploratory workflow for white Vinho Verde wi
 
 ## Dataset
 
-Use `winequality-white.csv` beside the notebook. The included CSV is the original UCI file. [Wine Quality dataset and licence](https://archive.ics.uci.edu/dataset/186/wine+quality)
+Use `winequality-white.csv` beside the notebook. The included CSV is the original white-wine file from *Wine Quality* by Cortez, Cerdeira, Almeida, Matos and Reis (2009), licensed under CC BY 4.0. [Wine Quality dataset and licence](https://doi.org/10.24432/C56S3T)
 
 ## Run
 
